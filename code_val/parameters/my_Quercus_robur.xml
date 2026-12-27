@@ -100,7 +100,7 @@ TROPISMES (tropismT, tropismN, tropismS), d'apres tropism.cpp et tropism.h
 		<parameter name="a" value="0.40" dev="0.05"/>
 		<!--   r = 0.12 cm/jour initial : pivot d'environ 1 m a 3 ans (chenes pedoncules de 1 a 5 ans, Polissya, Ukraine), soit 1.5 m a 5 ans et 2 m a 10 ans avec lmax = 250.   -->
 		<parameter name="r" value="0.12"/>
-		<parameter name="lmax" value="250" dev="60"/>
+		<parameter name="lmax" value="180" dev="43"/>
 		<parameter name="rlt" value="1e+09"/>
 		<parameter name="la" value="5.0"/>
 		<parameter name="lb" value="8"/>
@@ -145,9 +145,9 @@ TROPISMES (tropismT, tropismN, tropismS), d'apres tropism.cpp et tropism.h
 		<parameter name="ldelay" value="-1"/>
 		<parameter name="gf" value="1"/>
 		<!--   T = 2 : elle garde son cap, sans etre plaquee dans un plan horizontal.   -->
-		<parameter name="tropismT" value="2"/>
+		<parameter name="tropismT" value="0"/>
 		<!--   N faible et S moyen : leger meandre autour du cap. N n'influence pas l'evitement des tuyaux, gere par un mecanisme separe de CPlantBox.   -->
-		<parameter name="tropismN" value="0.05"/>
+		<parameter name="tropismN" value="2.0"/>
 		<parameter name="tropismS" value="0.10"/>
 		<parameter name="successor" ruleId="0" numLat="1" Where="" subType="3" organType="2" percentage="0.48"/>
 		<parameter name="successor" ruleId="1" numLat="1" where="0,1,2,3,4,5,6,7,8,9,10,11,12,13" subType="6" organType="2" percentage="0.12"/>
@@ -192,9 +192,9 @@ TROPISMES (tropismT, tropismN, tropismS), d'apres tropism.cpp et tropism.h
 		<parameter name="dxMin" value="1e-06"/>
 		<parameter name="ldelay" value="-1"/>
 		<parameter name="gf" value="1"/>
-		<parameter name="tropismT" value="1"/>
+		<parameter name="tropismT" value="2"/>
 		<!--   N faible : selection partielle, le gravitropisme redresse lentement ces racines nees presque horizontales.   -->
-		<parameter name="tropismN" value="0.5"/>
+		<parameter name="tropismN" value="2.0"/>
 		<parameter name="tropismS" value="0.12"/>
 		<parameter name="successor" ruleId="0" numLat="1" Where="" subType="3" organType="2" percentage="0.20"/>
 		<!--   Relais profond ST7 (20 %) : where="apex" = dernier point de ramification de la ST4 seulement.   -->
@@ -245,7 +245,7 @@ TROPISMES (tropismT, tropismN, tropismS), d'apres tropism.cpp et tropism.h
 	<root name="deep_bypass_roots" subType="7">
 		<parameter name="a" value="0.05" dev="0.01"/>
 		<parameter name="r" value="0.24" dev="0.04"/>
-		<parameter name="lmax" value="220" dev="60"/>
+		<parameter name="lmax" value="80" dev="22"/>
 		<parameter name="rlt" value="1e+09"/>
 		<parameter name="la" value="3.0"/>
 		<parameter name="lb" value="0"/>

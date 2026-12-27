@@ -17,6 +17,9 @@ from tree.species import PARAMETERS_DIRECTORY
 
 TIME_STEP_DAYS = 10.0
 HYDROTROPIC_SUBTYPES = (5, 6)
+# Aesculus ST6 are long horizontal laterals: with hydrotropism imposed (and tropismN 0.03)
+# they reach 360 cm, against a shallow sheet in the reference drawing.
+HYDROTROPISM_EXCLUDED = {"my_Aesculus_hippocastanum": (6,)}
 HYDROTROPISM = 3 
 # TropismS
 HYDROTROPIC_TROPISM_STRENGTH = 0.10
@@ -69,14 +72,16 @@ def assign_soil_hooks(plant: pb.Plant, elongation_grid, angle_grid) -> None:
             parameter.f_sa = angle_grid
 
 
-def assign_hydrotropism(plant: pb.Plant, water_lookup) -> None:
+def assign_hydrotropism(plant: pb.Plant, water_lookup, tree_name: str) -> None:
     """setSoil() has to precede initialize(): the tropism callbacks are built there, out of
     the soil the plant holds at that instant. Feed it the dimensionless water scale rather
     than raw matric potential - CPlantBox blends hydro and gravitropism 10:1, and a psi
     running to 1e5 would swamp the gravitropic term instead of outweighing it."""
+    excluded = tuple(subtype for prefix, subtypes in HYDROTROPISM_EXCLUDED.items()
+                     if tree_name.startswith(prefix) for subtype in subtypes)
     plant.setSoil(water_lookup)
     for parameter in plant.getOrganRandomParameter(pb.OrganTypes.root):
-        if parameter.subType in HYDROTROPIC_SUBTYPES:
+        if parameter.subType in HYDROTROPIC_SUBTYPES and parameter.subType not in excluded:
             parameter.tropismT = HYDROTROPISM
             parameter.tropismS = HYDROTROPIC_TROPISM_STRENGTH
 
@@ -98,7 +103,7 @@ def create_plant(geometry, elongation_grid, seed: int, tree: Path, angle_grid: O
     plant.setGeometry(geometry)
     assign_soil_hooks(plant, elongation_grid, angle_grid)
     if water_lookup is not None:
-        assign_hydrotropism(plant, water_lookup)
+        assign_hydrotropism(plant, water_lookup, Path(tree).name)
     plant.initialize(False)
     return plant
 
