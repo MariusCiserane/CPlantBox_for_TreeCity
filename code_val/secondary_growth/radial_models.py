@@ -1,4 +1,4 @@
-"""Rayons secondaires : loi d'age et section conservee (secondary_growth_modifications.md).
+"""Rayons secondaires : loi d'age et section conservee (secondary_growth_treecity.md).
 
 La section conservee est la recurrence depuis les pointes,
 coefficient * (somme des r_fille^exposant)^(1/exposant), avec un coefficient neutre (1) :

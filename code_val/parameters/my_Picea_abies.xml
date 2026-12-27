@@ -191,8 +191,8 @@ TROPISMES (tropismT, tropismN, tropismS), d'apres tropism.cpp et tropism.h
 		<!--   S = 0.10 (0.08 au depart) : tortuosite 40-100 cm de 1.016 a 1.025.   -->
 		<!--   ST3 (20 %) portees par ces laterales.   -->
 		<parameter name="successor" ruleId="0" numLat="1" Where="" subType="3" organType="2" percentage="0.20"/>
-		<!--   Regle ST7 (15 %). Ici l'attribut est ecrit Where (majuscule) : il n'est pas lu et la regle s'applique a tous les points de ramification de la ST4 (environ 6 : (95 - 4 - 1) / 18 + 1), soit environ 16 ST7 par arbre. Valeur testee et gardee telle quelle ; ecrit where="apex" en minuscules (patch apex), la regle ne s'appliquerait qu'a l'extremite.   -->
-		<parameter name="successor" ruleId="1" numLat="1" Where="apex" subType="7" organType="2" percentage="0.15"/>
+		<!--   Regle ST7 (15 %). Sans attribut where, elle s'applique a tous les points de ramification de la ST4 (environ 6 : (95 - 4 - 1) / 18 + 1), soit environ 16 ST7 par arbre. Valeur testee et gardee telle quelle ; avec where="apex" (patch apex), la regle ne s'appliquerait qu'a l'extremite.   -->
+		<parameter name="successor" ruleId="1" numLat="1" subType="7" organType="2" percentage="0.15"/>
 	</root>
 	<!--   ST5 : absorbantes tres courtes, racines terminales sans laterale.   -->
 	<root name="absorbing_short_roots" subType="5">

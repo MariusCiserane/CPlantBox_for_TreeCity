@@ -1,7 +1,7 @@
 """Reassigne les rayons racinaires d'un vtp CPlantBox par croissance secondaire.
 
 CPlantBox fige le rayon de chaque racine a sa creation. Ce post-processing le
-recalcule apres coup selon secondary_growth_modifications.md et reecrit le vtp enrichi :
+recalcule apres coup selon secondary_growth_treecity.md et reecrit le vtp enrichi :
 la geometrie et le CellData d'origine sont conserves, seuls des tableaux de rayons
 par noeud sont ajoutes. Les parametres sont ceux de l'espece (tree/species.py) ;
 --growth-rate, --allometric-exponent et --murray-exponent les remplacent.

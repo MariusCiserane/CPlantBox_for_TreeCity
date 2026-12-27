@@ -5,7 +5,7 @@ tree of 5 to 120 years that is wrong: the cambium thickens structural roots cont
 package **reassigns the radii after the simulation**, per node. Nothing is patched inside
 CPlantBox.
 
-Reference: `secondary_growth_modifications.md` (this folder). For every choice it says what was
+Reference: `secondary_growth_treecity.md` (this folder). For every choice it says what was
 done, why, and on which source or test it rests.
 
 Two callers:
@@ -132,7 +132,7 @@ carries over to the roots. The broadleaf taper is the *Betula pendula* mature st
 - **The collar is imposed, not fitted.** Its diameter is c × DBH(age) with c = 1.0, a lower bound
   without a source; at 120 years the simulated architecture can no longer feed it (the scale `s`
   of the fusion reaches 12 to 85). The limits, the validation at 5, 20, 50 and 120 years and the
-  sensitivity to c are in `secondary_growth_modifications.md` (§2, §13, §14).
+  sensitivity to c are in `secondary_growth_treecity.md` (§2, §13, §14).
 - **One taper law for every age** (the mature stand's), although it is steeper for young trees.
 - **Gompertz saturation is not implemented.** The power law is enough over the dataset's 5–120
   year range.

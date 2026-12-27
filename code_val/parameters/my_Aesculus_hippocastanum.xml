@@ -195,8 +195,8 @@ TROPISMES (tropismT, tropismN, tropismS), d'apres tropism.cpp et tropism.h
 		<parameter name="tropismN" value="0.4"/>
 		<parameter name="tropismS" value="0.12"/>
 		<parameter name="successor" ruleId="0" numLat="1" Where="" subType="3" organType="2" percentage="0.20"/>
-		<!--   Regle de relais profond ST7 (15 %). L'attribut Where = apex n'est pas lu par CPlantBox : la regle s'applique a tous les points de ramification (environ 1 ST7 par ST4). Ne pas le renommer where sans refaire les essais : il deviendrait actif et le nombre de ST7 changerait.   -->
-		<parameter name="successor" ruleId="1" numLat="1" Where="apex" subType="7" organType="2" percentage="0.15"/>
+		<!--   Regle de relais profond ST7 (15 %). Sans attribut where, elle s'applique a tous les points de ramification de la ST4 (environ 1 ST7 par ST4). Ne pas ajouter where="apex" sans refaire les essais : le nombre de ST7 changerait.   -->
+		<parameter name="successor" ruleId="1" numLat="1" subType="7" organType="2" percentage="0.15"/>
 	</root>
 	<!--   ST5 : absorbantes courtes, racines terminales sans laterale, qui meurent apres 30 ans.   -->
 	<root name="absorbing_short_roots" subType="5">

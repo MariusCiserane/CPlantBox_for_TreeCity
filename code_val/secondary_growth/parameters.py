@@ -1,7 +1,7 @@
 """Parametres de la croissance secondaire, un champ par constante du modele.
 
 Aucune valeur par defaut : les valeurs de chaque espece sont dans tree/species.py, justifiees dans
-secondary_growth_modifications.md.
+secondary_growth_treecity.md.
 """
 from dataclasses import dataclass
 

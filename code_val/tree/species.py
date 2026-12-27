@@ -34,7 +34,7 @@ class Species:
     xml_prefixes: tuple               # lowercase prefixes of the parameter files of this species
     depth_decay_beta: float           # Gale and Grigal, for the depth profile of the prior
     # Secondary growth of the species: collar diameter tied to the project DBH, taper from Kalliokoski et al.
-    # (see secondary_growth_modifications.md, section 2). Broadleaves use a Betula proxy: provisional.
+    # (see secondary_growth_treecity.md, section 2). Broadleaves use a Betula proxy: provisional.
     secondary_growth: SecondaryGrowthParameters
 
 # Collar diameter D0 = COLLAR_TO_DBH_RATIO * DBH(age). 1.0 is the lower bound (a root collar is usually
