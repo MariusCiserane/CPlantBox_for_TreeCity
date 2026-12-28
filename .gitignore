@@ -43,3 +43,6 @@ code_val/dataset_v2_runs/
 
 /code_val/local
 /code_val/inference
+
+/code_val/dataset_v5
+/code_val/pilot_v5
