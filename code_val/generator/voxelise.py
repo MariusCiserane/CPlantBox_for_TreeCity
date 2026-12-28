@@ -26,7 +26,7 @@ from generator.polylines import ROOT_ORGAN_TYPE
 from grid import VoxelGrid
 
 SAMPLE_STEP_CM = 1.0
-RADIUS_BIN_EDGES_CM = (0.0, 0.75, 2.0, 4.0, 8.0, 15.0)
+RADIUS_BIN_EDGES_CM = (0.0, 0.75, 2.0, 4.0, 8.0, 15.0, 25.0, 40.0)
 MAJOR_DIAMETER_CM = 2.0
 DIAMETER_CLASSES = ("major", "minor")
 OCCUPANCY_KINDS = ("radius", "centreline")
