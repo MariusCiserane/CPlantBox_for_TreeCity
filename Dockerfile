@@ -19,7 +19,7 @@ RUN sed -i 's/archive.ubuntu.com/mirror.init7.net/g' /etc/apt/sources.list && \
     && rm -rf /var/lib/apt/lists/*
 
 # openpyxl : requis par pandas.read_excel() pour lire SoilData_en.xlsx
-RUN pip3 install --no-cache-dir numpy scipy matplotlib pandas vtk mpi4py pybind11 openpyxl rosetta-soil
+RUN pip3 install --no-cache-dir numpy scipy matplotlib pandas vtk mpi4py pybind11 openpyxl rosetta-soil==0.1.2
 
 WORKDIR /app
 RUN git clone --recursive https://github.com/Plant-Root-Soil-Interactions-Modelling/CPlantBox.git .
